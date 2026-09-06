@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#061525">
+<meta name="description" content="GDP Global Marine Alliance Ltd — Marine Services, Ship Supply, Port & Offshore Support across West Africa.">
+<title>GDP Global Marine Alliance | Excellence in Marine Solutions</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<style>
+:root{
+  --navy:#061525; --navy2:#0b2137; --blue:#0d6efd; --cyan:#25b9e8;
+  --gold:#d6aa55; --gold2:#f1cf84; --white:#f7fbff; --muted:#9db0c2;
+  --line:rgba(255,255,255,.11); --card:rgba(12,35,57,.72);
+  --shadow:0 25px 70px rgba(0,0,0,.30); --radius:24px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"DM Sans",sans-serif;background:var(--navy);color:var(--white);line-height:1.65;overflow-x:hidden}
+h1,h2,h3,h4{font-family:Manrope,sans-serif;line-height:1.12}
+a{text-decoration:none;color:inherit}
+button,input,textarea,select{font:inherit}
+.container{width:min(1180px,92%);margin:auto}
+.topbar{background:#04101d;border-bottom:1px solid var(--line);font-size:12px;color:#b7c6d4}
+.topbar .inner{display:flex;justify-content:space-between;gap:20px;padding:9px 0}
+.topbar span{display:inline-flex;align-items:center;gap:7px;margin-right:20px}
+.nav{position:sticky;top:0;z-index:50;background:rgba(6,21,37,.86);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+.nav-inner{height:76px;display:flex;align-items:center;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:12px;font-family:Manrope;font-weight:800;letter-spacing:.4px}
+.logo-mark{width:42px;height:42px;border:1px solid rgba(214,170,85,.55);border-radius:12px;display:grid;place-items:center;background:linear-gradient(145deg,#102f4b,#061525);color:var(--gold2);font-size:18px}
+.logo small{display:block;color:var(--gold2);font-size:9px;letter-spacing:2.2px;margin-top:2px}
+.navlinks{display:flex;align-items:center;gap:28px;color:#cbd7e2;font-size:14px}
+.navlinks a{transition:.25s}
+.navlinks a:hover{color:#fff}
+.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:0;cursor:pointer;border-radius:999px;font-weight:700;transition:.25s}
+.nav-cta{padding:11px 18px;background:var(--gold);color:#081522}
+.nav-cta:hover,.btn-gold:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(214,170,85,.22)}
+.menu{display:none;background:none;border:0;color:white;font-size:26px}
+.hero{position:relative;min-height:680px;display:grid;align-items:center;overflow:hidden;background:
+linear-gradient(90deg,rgba(3,15,28,.98) 0%,rgba(3,15,28,.78) 48%,rgba(3,15,28,.25) 100%),
+url("https://images.unsplash.com/photo-1494412651409-8963ce7935a7?auto=format&fit=crop&w=2200&q=85") center/cover}
+.hero:after{content:"";position:absolute;inset:auto 0 0;height:180px;background:linear-gradient(transparent,var(--navy));pointer-events:none}
+.hero-content{position:relative;z-index:2;padding:95px 0 110px;max-width:780px}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;color:var(--gold2);font-size:12px;letter-spacing:2.4px;text-transform:uppercase;font-weight:800;margin-bottom:24px}
+.eyebrow:before{content:"";width:34px;height:1px;background:var(--gold)}
+.hero h1{font-size:clamp(48px,7vw,86px);letter-spacing:-4px;margin-bottom:24px}
+.hero h1 em{font-style:normal;color:var(--gold2)}
+.hero p{font-size:18px;color:#d3dee8;max-width:660px;margin-bottom:34px}
+.actions{display:flex;gap:13px;flex-wrap:wrap}
+.btn{padding:15px 23px;font-size:14px}
+.btn-gold{background:var(--gold);color:#071421}
+.btn-outline{border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.05);color:white;backdrop-filter:blur(8px)}
+.btn-outline:hover{background:rgba(255,255,255,.1)}
+.hero-meta{display:flex;gap:34px;margin-top:52px;padding-top:24px;border-top:1px solid var(--line);max-width:700px}
+.hero-meta strong{font-family:Manrope;font-size:22px}
+.hero-meta span{display:block;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:1.3px;margin-top:2px}
+section{padding:105px 0}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:48px}
+.kicker{color:var(--gold2);font-size:11px;letter-spacing:2px;text-transform:uppercase;font-weight:800;margin-bottom:13px}
+.section-head h2{font-size:clamp(34px,4vw,53px);letter-spacing:-2px;max-width:700px}
+.section-head p{color:var(--muted);max-width:450px}
+.intro{background:linear-gradient(180deg,#081b2e,#061525)}
+.about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:70px;align-items:center}
+.about-copy p{color:#aebfce;margin:20px 0}
+.about-image{min-height:510px;border-radius:30px;overflow:hidden;position:relative;background:url("https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=1400&q=85") center/cover;box-shadow:var(--shadow)}
+.about-image:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(2,13,23,.6),transparent 55%)}
+.badge-card{position:absolute;z-index:2;bottom:24px;left:24px;background:rgba(5,18,31,.86);border:1px solid var(--line);padding:19px 21px;border-radius:18px;backdrop-filter:blur(12px)}
+.badge-card b{font-family:Manrope;font-size:22px}.badge-card small{display:block;color:#aabaca;margin-top:2px}
+.services{background:#061525}
+.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.service{min-height:280px;border:1px solid var(--line);background:linear-gradient(145deg,rgba(16,45,71,.7),rgba(7,25,42,.72));border-radius:22px;padding:27px;position:relative;overflow:hidden;transition:.3s}
+.service:before{content:"";position:absolute;width:130px;height:130px;border-radius:50%;right:-55px;top:-55px;background:rgba(37,185,232,.08)}
+.service:hover{transform:translateY(-7px);border-color:rgba(214,170,85,.45);box-shadow:var(--shadow)}
+.icon{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;background:rgba(214,170,85,.1);border:1px solid rgba(214,170,85,.25);color:var(--gold2);font-size:22px;margin-bottom:35px}
+.service h3{font-size:20px;margin-bottom:11px}.service p{color:#99adbe;font-size:14px}
+.service a{position:absolute;bottom:25px;color:var(--gold2);font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:1px}
+.stats{padding:0 0 100px}
+.stat-band{border:1px solid var(--line);border-radius:24px;background:linear-gradient(90deg,#0a2942,#0b1e32);display:grid;grid-template-columns:repeat(4,1fr);overflow:hidden}
+.stat{padding:34px 28px;border-right:1px solid var(--line)}.stat:last-child{border:0}
+.stat strong{font:800 35px Manrope;color:var(--white)}.stat span{display:block;color:var(--muted);font-size:12px;margin-top:5px;text-transform:uppercase;letter-spacing:1.1px}
+.coverage{background:linear-gradient(180deg,#071b2c,#061525)}
+.coverage-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:stretch}
+.map{min-height:470px;border-radius:28px;border:1px solid var(--line);background:
+radial-gradient(circle at 65% 35%,rgba(37,185,232,.18),transparent 25%),
+linear-gradient(145deg,#0a2b43,#071727);position:relative;overflow:hidden}
+.map:before{content:"WEST AFRICA";position:absolute;left:32px;top:30px;color:rgba(255,255,255,.18);font:800 13px Manrope;letter-spacing:3px}
+.route{position:absolute;left:19%;top:53%;width:64%;height:2px;background:linear-gradient(90deg,transparent,var(--gold),var(--cyan),transparent);transform:rotate(-10deg)}
+.port{position:absolute;width:11px;height:11px;background:var(--gold2);border-radius:50%;box-shadow:0 0 0 7px rgba(214,170,85,.12)}
+.port:after{content:attr(data-name);position:absolute;left:17px;top:-5px;white-space:nowrap;color:#c8d6e2;font-size:11px}
+.lome{left:46%;top:53%}.tema{left:38%;top:48%}.cotonou{left:52%;top:51%}.lagos{left:57%;top:52%}
+.coverage-list{display:grid;gap:12px}
+.location{padding:21px;border:1px solid var(--line);border-radius:18px;background:rgba(10,33,53,.55);display:flex;gap:17px;align-items:center}
+.flag{font-size:24px}.location h3{font-size:17px}.location p{color:var(--muted);font-size:13px}
+.hse{background:#061525}
+.hse-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.hse-card{padding:28px;border:1px solid var(--line);border-radius:22px;background:#081c2e}
+.hse-card h3{margin:17px 0 8px}.hse-card p{font-size:14px;color:var(--muted)}
+.catalog{background:linear-gradient(180deg,#071b2c,#061525)}
+.catalog-box{border:1px solid var(--line);border-radius:28px;padding:30px;background:#081c2e}
+.catalog-tools{display:flex;gap:12px;justify-content:space-between;margin-bottom:20px;flex-wrap:wrap}
+.search{background:#051522;border:1px solid var(--line);color:white;border-radius:12px;padding:13px 15px;min-width:260px;outline:none}
+.filter{display:flex;gap:7px;flex-wrap:wrap}.filter button{border:1px solid var(--line);background:transparent;color:#b8c7d5;border-radius:999px;padding:9px 13px;cursor:pointer}.filter button.active{background:var(--gold);color:#081522;border-color:var(--gold)}
+.catalog-table{width:100%;border-collapse:collapse;font-size:13px}.catalog-table th{text-align:left;color:var(--gold2);font-size:10px;letter-spacing:1.2px;text-transform:uppercase;padding:12px;border-bottom:1px solid var(--line)}.catalog-table td{padding:12px;border-bottom:1px solid rgba(255,255,255,.06);color:#c4d1dc}.catalog-table tr:last-child td{border:0}
+.process{background:#061525}.process-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px}
+.steps{border-left:1px solid rgba(214,170,85,.35)}.step{position:relative;padding:0 0 34px 40px}.step:last-child{padding-bottom:0}.step:before{content:"";position:absolute;left:-7px;top:4px;width:13px;height:13px;border-radius:50%;background:var(--gold2);box-shadow:0 0 0 7px var(--navy)}.step b{color:var(--gold2);font-size:11px;letter-spacing:1.7px}.step h3{margin:7px 0}.step p{color:var(--muted);font-size:14px}
+.cta{padding:85px 0}.cta-box{position:relative;overflow:hidden;border:1px solid rgba(214,170,85,.35);border-radius:30px;padding:70px;background:linear-gradient(120deg,#0d304c,#091b2c 55%,#0d2940);box-shadow:var(--shadow)}
+.cta-box:after{content:"⚓";position:absolute;right:50px;bottom:-55px;font-size:230px;color:rgba(255,255,255,.025);transform:rotate(-12deg)}
+.cta-box h2{font-size:clamp(35px,5vw,58px);max-width:730px;letter-spacing:-2px}.cta-box p{color:#a9bdcd;max-width:620px;margin:18px 0 28px}
+.footer{background:#03101c;border-top:1px solid var(--line);padding:60px 0 25px}.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:35px}.footer h4{font-size:13px;text-transform:uppercase;letter-spacing:1.5px;color:var(--gold2);margin-bottom:16px}.footer p,.footer a{color:#8ea2b4;font-size:13px;display:block;margin:7px 0}.footer a:hover{color:white}.copyright{border-top:1px solid var(--line);margin-top:42px;padding-top:20px;color:#657b8e;font-size:11px;display:flex;justify-content:space-between;gap:20px}
+.modal{position:fixed;inset:0;z-index:100;background:rgba(0,7,14,.78);backdrop-filter:blur(12px);display:none;place-items:center;padding:20px}.modal.open{display:grid}.modal-card{width:min(650px,100%);max-height:90vh;overflow:auto;background:#092039;border:1px solid var(--line);border-radius:25px;padding:30px;position:relative;box-shadow:var(--shadow)}.close{position:absolute;right:18px;top:16px;background:transparent;border:0;color:#9db0c2;font-size:25px;cursor:pointer}.modal-card h2{font-size:31px;margin-bottom:8px}.modal-card>p{color:var(--muted);font-size:14px;margin-bottom:22px}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:13px}.field{display:flex;flex-direction:column;gap:6px}.field.full{grid-column:1/-1}.field label{font-size:11px;color:#9fb1c0;text-transform:uppercase;letter-spacing:1px}.field input,.field textarea,.field select{background:#051522;border:1px solid var(--line);color:white;border-radius:11px;padding:12px;outline:none}.field textarea{min-height:100px;resize:vertical}
+.toast{position:fixed;bottom:24px;left:50%;transform:translate(-50%,20px);background:#102d46;border:1px solid var(--line);padding:13px 18px;border-radius:999px;opacity:0;pointer-events:none;z-index:200;transition:.3s;font-size:13px}.toast.show{opacity:1;transform:translate(-50%,0)}
+.reveal{opacity:0;transform:translateY(24px);transition:.7s}.reveal.visible{opacity:1;transform:none}
+@media(max-width:900px){
+ .navlinks{display:none}.menu{display:block}.nav-cta{display:none}.hero{min-height:650px;background-position:58% center}.about-grid,.coverage-grid,.process-grid{grid-template-columns:1fr}.service-grid{grid-template-columns:1fr 1fr}.hse-grid{grid-template-columns:1fr 1fr}.footer-grid{grid-template-columns:1fr 1fr}.stat-band{grid-template-columns:1fr 1fr}.stat:nth-child(2){border-right:0}.stat:nth-child(-n+2){border-bottom:1px solid var(--line)}
+}
+@media(max-width:600px){
+ .topbar{display:none}.nav-inner{height:68px}.hero h1{font-size:48px;letter-spacing:-2.5px}.hero p{font-size:16px}.hero-meta{gap:18px}.hero-meta strong{font-size:18px}.service-grid,.hse-grid,.footer-grid,.stat-band{grid-template-columns:1fr}.stat{border-right:0;border-bottom:1px solid var(--line)}.stat:last-child{border-bottom:0}.section-head{display:block}.section-head p{margin-top:16px}.about-image{min-height:380px}.cta-box{padding:42px 27px}.catalog-box{padding:18px;overflow:hidden}.catalog-table{min-width:650px}.catalog-box{overflow-x:auto}.catalog-tools{min-width:650px}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.copyright{display:block}.copyright span{display:block;margin-top:7px}
+}
+
+/* --- Corporate refinement layer --- */
+:root{
+  --navy:#071522;--navy2:#0c2439;--blue:#1168a6;--cyan:#2aa8d1;
+  --gold:#c8a35b;--gold2:#e2c27c;--white:#f4f7fa;--muted:#93a7b9;
+  --line:rgba(211,224,235,.13);--card:rgba(13,38,59,.78);
+  --shadow:0 28px 80px rgba(0,0,0,.34);--radius:20px;
+}
+body{letter-spacing:.005em}
+.topbar{letter-spacing:.01em}
+.topbar i{color:var(--gold2);font-size:11px}
+.nav{background:rgba(7,21,34,.94)}
+.logo-mark{
+  width:46px;height:46px;border-radius:10px;position:relative;
+  background:#0a2236;border-color:rgba(226,194,124,.48);
+  display:flex;align-items:center;justify-content:center;gap:3px;
+  font-size:10px;letter-spacing:.5px;
+}
+.logo-mark span{font-family:Manrope;font-weight:800}
+.logo-mark i{font-size:9px;color:var(--gold2);position:absolute;right:5px;bottom:5px}
+.logo{gap:11px}.logo small{font-size:8px;letter-spacing:2px}
+.hero{min-height:720px}
+.hero:before{
+  content:"";position:absolute;inset:0;z-index:1;
+  background:linear-gradient(90deg,rgba(2,12,21,.25),transparent 65%);
+  pointer-events:none
+}
+.hero-content{padding-top:110px}
+.eyebrow{letter-spacing:2px}
+.eyebrow-line{width:34px;height:1px;background:var(--gold);display:inline-block}
+.hero h1{max-width:850px}
+.hero h1 em{color:var(--gold2)}
+.actions .btn i{font-size:11px}
+.btn{letter-spacing:.01em}
+.service{
+  min-height:295px;padding:30px;
+  background:linear-gradient(155deg,rgba(14,42,65,.92),rgba(7,24,39,.82));
+}
+.service:after{
+  content:"";position:absolute;left:0;top:0;width:2px;height:0;
+  background:var(--gold2);transition:.35s
+}
+.service:hover:after{height:100%}
+.service:hover{transform:translateY(-5px)}
+.icon{font-size:17px}
+.service a:after{content:"";display:inline-block;width:18px;height:1px;background:var(--gold);margin:0 0 3px 7px;transition:.25s}
+.service a:hover:after{width:27px}
+.stat strong{font-size:32px}
+.map{
+  background:
+    radial-gradient(circle at 65% 35%,rgba(42,168,209,.14),transparent 27%),
+    linear-gradient(145deg,#0a2a41,#071727);
+}
+.map:after{
+  content:"";position:absolute;inset:0;
+  background-image:linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),
+                   linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);
+  background-size:42px 42px;opacity:.35;pointer-events:none
+}
+.location{transition:.25s}
+.location:hover{border-color:rgba(226,194,124,.3);transform:translateX(3px)}
+.catalog-table td:first-child{font-weight:600;color:#e1e8ee}
+.catalog-table tbody tr{transition:.18s}
+.catalog-table tbody tr:hover{background:rgba(255,255,255,.025)}
+.cta-box{background:linear-gradient(120deg,#0d2e47,#091c2d 55%,#0b253a)}
+.modal-card{background:#091f32}
+.field input:focus,.field textarea:focus,.field select:focus,.search:focus{
+  border-color:rgba(226,194,124,.58);box-shadow:0 0 0 3px rgba(226,194,124,.07)
+}
+.mobile-open{
+  display:flex!important;position:absolute;left:0;right:0;top:68px;
+  background:#071522;border-bottom:1px solid var(--line);
+  padding:18px 4%;flex-direction:column;align-items:flex-start;gap:18px
+}
+.mobile-open .nav-cta{display:inline-flex}
+@media(max-width:900px){
+  .hero{min-height:680px}
+  .hero-content{padding-top:90px}
+}
+@media(max-width:600px){
+  .hero{min-height:690px}
+  .hero-content{padding-top:72px}
+  .hero h1{font-size:45px}
+  .hero-meta{flex-wrap:wrap}
+  .hero-meta>div{min-width:120px}
+  .logo-mark{width:42px;height:42px}
+}
+
+</style>
+</head>
+<body>
+<div class="topbar">
+ <div class="container inner">
+  <div><span>⚓ West Africa Marine Support</span><span>24/7 Operational Response</span></div>
+  <div><span><i class="fa-regular fa-envelope"></i> gdpglobalmarinealliance@gmail.com</span><span><i class="fa-solid fa-phone"></i> +234 915 541 6109</span></div>
+ </div>
+</div>
+
+<nav class="nav">
+ <div class="container nav-inner">
+  <a href="#home" class="logo"><span class="logo-mark"><span>GDP</span><i class="fa-solid fa-ship"></i></span><span>GDP GLOBAL<small>MARINE ALLIANCE LTD</small></span></a>
+  <div class="navlinks">
+   <a href="#about">Company</a><a href="#services">Services</a><a href="#coverage">Coverage</a><a href="#catalog">Ship Supply</a><a href="#hse">HSE</a>
+   <button class="nav-cta" onclick="openQuote()">Request Service <i class="fa-solid fa-arrow-right"></i></button>
+  </div>
+  <button class="menu" aria-label="Open navigation" onclick="toggleMenu()"><i class="fa-solid fa-bars"></i></button>
+ </div>
+</nav>
+
+<main>
+<section class="hero" id="home">
+ <div class="container hero-content reveal">
+  <div class="eyebrow"><span class="eyebrow-line"></span>West Africa Marine Operations</div>
+  <h1>Marine support, <em>planned around the vessel.</em></h1>
+  <p>Practical marine services, ship supply and port support coordinated for vessels operating across Togo, Ghana, Benin, Nigeria and the wider West African coast.</p>
+  <div class="actions"><button class="btn btn-gold" onclick="openQuote()">Request Marine Support <i class="fa-solid fa-arrow-right"></i></button><a class="btn btn-outline" href="#services">Explore Services <i class="fa-solid fa-arrow-down"></i></a></div>
+  <div class="hero-meta"><div><strong>24/7</strong><span>Operations response</span></div><div><strong>04</strong><span>Core markets</span></div><div><strong>01</strong><span>Point of coordination</span></div></div>
+ </div>
+</section>
+
+<section class="intro" id="about">
+ <div class="container about-grid">
+  <div class="about-copy reveal">
+   <div class="kicker">01 — Company</div>
+   <h2>Built around the reality of vessel schedules.</h2>
+   <p>GDP Global Marine Alliance Ltd is a marine services and ship-support company headquartered in Baguida, Lomé, Togo. We provide reliable, efficient and cost-effective support to vessels operating in West African waters.</p>
+   <p>We support shipowners, ship managers, offshore operators, charterers, vessel agents and maritime contractors with essential services designed to minimize port delays, maintain operational efficiency and support safe, environmentally responsible operations.</p>
+   <div class="actions"><a class="btn btn-outline" href="#process">How We Work →</a></div>
+  </div>
+  <div class="about-image reveal"><div class="badge-card"><b>Baguida · Lomé</b><small>Strategic West African Marine Base</small></div></div>
+ </div>
+</section>
+
+<section class="services" id="services">
+ <div class="container">
+  <div class="section-head reveal"><div><div class="kicker">02 — Marine Services</div><h2>Essential support, coordinated from one point.</h2></div><p>From potable water and provisions to crew movement and marine waste support, our operations are structured around speed, communication and dependable execution.</p></div>
+  <div class="service-grid">
+   <article class="service reveal"><div class="icon"><i class="fa-solid fa-droplet"></i></div><h3>Fresh Water Supply</h3><p>Potable water supply to vessels at port, anchorage and approved locations, with delivery scheduling, transfer support and quantity documentation.</p><a href="#" onclick="serviceInfo('Fresh Water Supply');return false">View service →</a></article>
+   <article class="service reveal"><div class="icon"><i class="fa-solid fa-boxes-stacked"></i></div><h3>Fresh Provisions</h3><p>Fresh, frozen, dry and vessel-requested provisions sourced, inspected, packed and delivered to support crew and offshore operations.</p><a href="#" onclick="serviceInfo('Fresh Provision Supply');return false">View service →</a></article>
+   <article class="service reveal"><div class="icon"><i class="fa-solid fa-user-group"></i></div><h3>Crew Change</h3><p>Arrival, departure, transport, accommodation, immigration, port access, launch transfers and joining/sign-off coordination.</p><a href="#" onclick="serviceInfo('Crew Change Services');return false">View service →</a></article>
+   <article class="service reveal"><div class="icon"><i class="fa-solid fa-recycle"></i></div><h3>Garbage Removal</h3><p>Collection and disposal support for permitted ship-generated waste, with identification, safe removal, transportation and documentation.</p><a href="#" onclick="serviceInfo('Garbage Removal');return false">View service →</a></article>
+   <article class="service reveal"><div class="icon"><i class="fa-solid fa-oil-can"></i></div><h3>Sludge & Slop Removal</h3><p>Coordination and/or removal of sludge, oily residues, slops, tank residues and waste oil subject to applicable requirements.</p><a href="#" onclick="serviceInfo('Sludge & Slop Removal');return false">View service →</a></article>
+   <article class="service reveal"><div class="icon"><i class="fa-solid fa-water"></i></div><h3>Underwater Clearing</h3><p>Underwater inspection and clearing support including marine debris, ropes, nets, propeller-area checks and authorized hull services.</p><a href="#" onclick="serviceInfo('Underwater Clearing');return false">View service →</a></article>
+  </div>
+ </div>
+</section>
+
+<section class="stats">
+ <div class="container"><div class="stat-band reveal">
+  <div class="stat"><strong>01</strong><span>Integrated Marine Partner</span></div>
+  <div class="stat"><strong>24/7</strong><span>Response Model</span></div>
+  <div class="stat"><strong>04</strong><span>Primary West African Markets</span></div>
+  <div class="stat"><strong>∞</strong><span>Long-Term Partnerships</span></div>
+ </div></div>
+</section>
+
+<section class="coverage" id="coverage">
+ <div class="container">
+  <div class="section-head reveal"><div><div class="kicker">03 — Coverage</div><h2>A practical network along the West African coast.</h2></div><p>Headquartered in Baguida, Lomé, with a service network designed to coordinate support across key maritime locations.</p></div>
+  <div class="coverage-grid">
+   <div class="map reveal"><div class="route"></div><span class="port tema" data-name="Tema"></span><span class="port lome" data-name="Lomé"></span><span class="port cotonou" data-name="Cotonou"></span><span class="port lagos" data-name="Lagos"></span></div>
+   <div class="coverage-list">
+    <div class="location reveal"><div class="flag">🇹🇬</div><div><h3>Togo</h3><p>Lomé Port and surrounding maritime operations.</p></div></div>
+    <div class="location reveal"><div class="flag">🇬🇭</div><div><h3>Ghana</h3><p>Tema, Takoradi and surrounding offshore areas.</p></div></div>
+    <div class="location reveal"><div class="flag">🇧🇯</div><div><h3>Benin</h3><p>Cotonou and surrounding maritime operations.</p></div></div>
+    <div class="location reveal"><div class="flag">🇳🇬</div><div><h3>Nigeria</h3><p>Lagos, Warri, Port Harcourt, Onne, Calabar and other approved locations, subject to local arrangements.</p></div></div>
+    <div class="location reveal"><div class="flag">🌍</div><div><h3>Wider West Africa</h3><p>Additional locations can be coordinated through local partners and our marine-service network.</p></div></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="hse" id="hse">
+ <div class="container">
+  <div class="section-head reveal"><div><div class="kicker">04 — HSE & Quality</div><h2>Safety and environmental care remain part of every operation.</h2></div><p>Our service approach places personnel, vessel, environmental protection and accurate documentation at the centre of execution.</p></div>
+  <div class="hse-grid">
+   <div class="hse-card reveal"><div class="icon"><i class="fa-solid fa-shield-halved"></i></div><h3>Health & Safety</h3><p>Emphasis on personnel and vessel safety, safe transfer operations, appropriate PPE and compliance with port requirements.</p></div>
+   <div class="hse-card reveal"><div class="icon"><i class="fa-solid fa-water"></i></div><h3>Environmental Care</h3><p>Pollution prevention, responsible waste handling and environmental protection are considered throughout relevant operations.</p></div>
+   <div class="hse-card reveal"><div class="icon"><i class="fa-solid fa-check"></i></div><h3>Quality Assurance</h3><p><b>Right Service + Right Time + Right Quantity + Right Documentation.</b> We monitor delivery against client requirements.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="catalog" id="catalog">
+ <div class="container">
+  <div class="section-head reveal"><div><div class="kicker">05 — Ship Supply</div><h2>Ship supply organised around the vessel's requirement.</h2></div><p>Our supply capability covers fresh, frozen, canned, dry and beverage categories. Search the representative catalogue below.</p></div>
+  <div class="catalog-box reveal">
+   <div class="catalog-tools">
+    <input class="search" id="search" placeholder="Search provisions…" oninput="renderCatalog()">
+    <div class="filter"><button class="active" data-cat="all" onclick="setCat(this,'all')">All</button><button data-cat="meat" onclick="setCat(this,'meat')">Meat</button><button data-cat="fresh" onclick="setCat(this,'fresh')">Fresh</button><button data-cat="dry" onclick="setCat(this,'dry')">Dry Stores</button><button data-cat="other" onclick="setCat(this,'other')">Other</button></div>
+   </div>
+   <table class="catalog-table"><thead><tr><th>Item</th><th>Category</th><th>Unit</th></tr></thead><tbody id="catalogBody"></tbody></table>
+  </div>
+ </div>
+</section>
+
+<section class="process" id="process">
+ <div class="container process-grid">
+  <div class="reveal"><div class="kicker">06 — Operations</div><h2>A clear process from first request to completion.</h2><p style="color:var(--muted);margin-top:20px;max-width:500px">Our operational process is designed around speed and communication because vessel schedules cannot wait.</p><button class="btn btn-gold" style="margin-top:28px" onclick="openQuote()">Start a Service Request →</button></div>
+  <div class="steps">
+   <div class="step reveal"><b>STEP 01</b><h3>Client Request</h3><p>The vessel, ship manager, owner or agent sends the service requirement.</p></div>
+   <div class="step reveal"><b>STEP 02</b><h3>Quotation</h3><p>We assess the requirement and provide a competitive quotation.</p></div>
+   <div class="step reveal"><b>STEP 03</b><h3>Planning</h3><p>Personnel, equipment, suppliers, transport and necessary approvals are coordinated.</p></div>
+   <div class="step reveal"><b>STEP 04</b><h3>Execution</h3><p>The service is performed according to the agreed schedule and operational requirements.</p></div>
+   <div class="step reveal"><b>STEP 05</b><h3>Documentation</h3><p>Relevant delivery notes, receipts, waste documentation or service confirmation are provided.</p></div>
+   <div class="step reveal"><b>STEP 06</b><h3>Follow-Up</h3><p>We confirm completion and address additional requirements from the vessel or client.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="cta">
+ <div class="container"><div class="cta-box reveal">
+  <div class="kicker">Ready when your vessel is.</div><h2>Send the requirement. We will coordinate the service.</h2>
+  <p>Request fresh water, provisions, crew change, waste support or underwater marine services across our West African operating network.</p>
+  <div class="actions"><button class="btn btn-gold" onclick="openQuote()">Request a Quotation →</button><a class="btn btn-outline" href="mailto:gdpglobalmarinealliance@gmail.com">Email Operations</a></div>
+ </div></div>
+</section>
+</main>
+
+<footer class="footer">
+ <div class="container">
+  <div class="footer-grid">
+   <div><a class="logo" href="#home"><span class="logo-mark"><span>GDP</span><i class="fa-solid fa-ship"></i></span><span>GDP GLOBAL<small>MARINE ALLIANCE LTD</small></span></a><p style="margin-top:18px;max-width:270px">Marine Services • Ship Supply • Port & Offshore Support. Excellence in Marine Solutions.</p></div>
+   <div><h4>Services</h4><a href="#services">Fresh Water</a><a href="#services">Fresh Provisions</a><a href="#services">Crew Change</a><a href="#services">Garbage Removal</a><a href="#services">Sludge & Slop</a><a href="#services">Underwater Clearing</a></div>
+   <div><h4>Coverage</h4><a href="#coverage">Togo</a><a href="#coverage">Ghana</a><a href="#coverage">Benin</a><a href="#coverage">Nigeria</a><a href="#coverage">West Africa Network</a></div>
+   <div><h4>Contact</h4><p>Baguida, Lomé, Togo</p><a href="tel:+2349155416109">+234 915 541 6109</a><a href="tel:+22870476737">+228 7047 67 37</a><a href="tel:+22879844868">+228 79 84 48 68</a><a href="mailto:gdpglobalmarinealliance@gmail.com">gdpglobalmarinealliance@gmail.com</a></div>
+  </div>
+  <div class="copyright"><span>© <span id="year"></span> GDP Global Marine Alliance Ltd. All rights reserved.</span><span>Reliable Marine Support · Efficient Operations · Professional Service</span></div>
+ </div>
+</footer>
+
+<div class="modal" id="quoteModal" onclick="if(event.target===this)closeQuote()">
+ <div class="modal-card">
+  <button class="close" onclick="closeQuote()">×</button>
+  <div class="kicker">Service Request</div><h2>Request marine support.</h2><p>Send the requirement and our operations team can follow up with the appropriate quotation and coordination.</p>
+  <form onsubmit="submitQuote(event)">
+   <div class="form-grid">
+    <div class="field"><label>Company</label><input id="company" required placeholder="Company name"></div>
+    <div class="field"><label>Contact</label><input id="contact" required placeholder="Your name"></div>
+    <div class="field"><label>Email</label><input id="email" type="email" required placeholder="name@company.com"></div>
+    <div class="field"><label>Vessel</label><input id="vessel" placeholder="Vessel name"></div>
+    <div class="field"><label>Service</label><select id="service"><option>Fresh Water Supply</option><option>Fresh Provision Supply</option><option>Crew Change</option><option>Garbage Removal</option><option>Sludge & Slop Removal</option><option>Underwater Clearing</option><option>Other Marine Support</option></select></div>
+    <div class="field"><label>Port / Location</label><input id="location" placeholder="Lomé / Tema / Cotonou / Lagos…"></div>
+    <div class="field full"><label>Requirement</label><textarea id="message" required placeholder="Tell us the quantity, timing, vessel requirement or other operational details…"></textarea></div>
+   </div>
+   <button class="btn btn-gold" style="width:100%;margin-top:18px">Send Request →</button>
+  </form>
+ </div>
+</div>
+<div class="modal" id="serviceModal" onclick="if(event.target===this)closeService()">
+ <div class="modal-card"><button class="close" onclick="closeService()">×</button><div class="kicker">Marine Service</div><h2 id="serviceTitle"></h2><p id="serviceText"></p><button class="btn btn-gold" onclick="closeService();openQuote()">Request this service →</button></div>
+</div>
+<div class="toast" id="toast">Request prepared — your email client will open.</div>
+
+<script>
+const catalog=[
+ ["Beef Round Boneless","Meat","KGS"],["Beef Loins","Meat","KGS"],["Beef Ox-Feet","Meat","KGS"],["Beef Tongue","Meat","KGS"],["Beef Liver","Meat","KGS"],["Fresh Tripe","Meat","KGS"],["Pork Meat Boneless","Meat","KGS"],["Pork Loins","Meat","KGS"],["Pork Leg","Meat","KGS"],["Pork Minced","Meat","KGS"],["Bacon","Meat","KGS"],["Chicken Whole","Fresh","KGS"],["Chicken Wings","Fresh","KGS"],["Chicken Legs","Fresh","KGS"],["Eggs","Fresh","PCS"],["Fish for Frying","Fresh","KGS"],["Fish for Boiling","Fresh","KGS"],["Butter Salted","Fresh","KGS"],["Cheese Gouda","Fresh","KGS"],["Long Life Milk","Fresh","LTRS"],["Fresh Vegetables","Fresh","KGS"],["Potatoes","Fresh","KGS"],["Tomatoes","Fresh","KGS"],["Cucumbers","Fresh","KGS"],["Carrots","Fresh","KGS"],["Apples","Fresh","KGS"],["Bananas","Fresh","KGS"],["Orange","Fresh","KGS"],["Lemons","Fresh","KGS"],["Rice","Dry Stores","KGS"],["Flour All Purpose","Dry Stores","KGS"],["Macaroni","Dry Stores","KGS"],["Spaghetti","Dry Stores","KGS"],["Noodles","Dry Stores","PKTS"],["Sugar","Dry Stores","KGS"],["Coffee Instant","Dry Stores","JARS"],["Tea in Bags","Dry Stores","PKTS"],["Honey","Dry Stores","JARS"],["Assorted Biscuits","Dry Stores","PKTS"],["Salt Cooking","Dry Stores","KGS"],["Pepper Black","Dry Stores","KGS"],["Tomato Ketchup","Other","BTLS"],["Mayonnaise","Other","JARS"],["Olive Oil","Other","LTRS"],["Cooking Oil","Other","LTRS"],["Frozen Pizza","Other","PCS"],["Hot Dog Sausage","Other","PCS"],["Burger Patties","Other","PCS"]
+];
+let activeCat='all';
+function renderCatalog(){
+ const q=document.getElementById('search').value.toLowerCase();
+ const rows=catalog.filter(x=>(activeCat==='all'||x[1].toLowerCase().replace(' ','')===activeCat.replace(' ','') ) && x[0].toLowerCase().includes(q)).slice(0,14);
+ document.getElementById('catalogBody').innerHTML=rows.map(x=>`<tr><td>${x[0]}</td><td>${x[1]}</td><td>${x[2]}</td></tr>`).join('') || '<tr><td colspan="3">No matching items found.</td></tr>';
+}
+function setCat(btn,cat){activeCat=cat;document.querySelectorAll('.filter button').forEach(b=>b.classList.remove('active'));btn.classList.add('active');renderCatalog()}
+const serviceTexts={
+"Fresh Water Supply":"Potable water supply to vessels at ports, anchorage areas and other approved locations, including delivery coordination, hose connection and transfer support, water quantity documentation and schedule coordination.",
+"Fresh Provision Supply":"Fresh vegetables, fruits, meat and poultry, fish and seafood, eggs, bakery products, grains, frozen products, dairy, beverages, dry provisions, canned foods and cooking ingredients, subject to availability.",
+"Crew Change Services":"Arrival and departure coordination, airport and port transportation, hotel accommodation coordination, immigration and port access arrangements, launch/boat transfer coordination, documentation and joining/sign-off crew assistance.",
+"Garbage Removal":"Ship-generated garbage collection and disposal support covering permitted domestic/general waste, food waste, plastics, packaging, paper/cardboard, glass, metal and operational waste.",
+"Sludge & Slop Removal":"Coordination and/or removal support for sludge, oily-water residues, slops, tank residues and waste oil, including collection, transportation and disposal documentation where applicable.",
+"Underwater Clearing":"Underwater inspection and clearing support including underwater obstructions, ropes, nets, marine debris, propeller-area inspection/clearing, hull-area inspection and authorized cleaning support."
+};
+function serviceInfo(name){document.getElementById('serviceTitle').textContent=name;document.getElementById('serviceText').textContent=serviceTexts[name]||'Professional marine support coordinated around your vessel requirement and applicable operational requirements.';document.getElementById('serviceModal').classList.add('open');document.body.style.overflow='hidden'}
+function closeService(){document.getElementById('serviceModal').classList.remove('open');document.body.style.overflow=''}
+function openQuote(){document.getElementById('quoteModal').classList.add('open');document.body.style.overflow='hidden'}
+function closeQuote(){document.getElementById('quoteModal').classList.remove('open');document.body.style.overflow=''}
+function toggleMenu(){
+  document.querySelector('.navlinks').classList.toggle('mobile-open');
+}
+document.querySelectorAll('.navlinks a').forEach(a=>a.addEventListener('click',()=>document.querySelector('.navlinks').classList.remove('mobile-open')));
+
+function submitQuote(e){
+ e.preventDefault();
+ const subject=encodeURIComponent('Marine Service Request — '+document.getElementById('service').value);
+ const body=encodeURIComponent(
+ `Company: ${company.value}\nContact: ${contact.value}\nEmail: ${email.value}\nVessel: ${vessel.value}\nService: ${service.value}\nPort/Location: ${location.value}\n\nRequirement:\n${message.value}`);
+ window.location.href=`mailto:gdpglobalmarinealliance@gmail.com?subject=${subject}&body=${body}`;
+ closeQuote();document.getElementById('toast').classList.add('show');setTimeout(()=>document.getElementById('toast').classList.remove('show'),4000);
+}
+document.getElementById('year').textContent=new Date().getFullYear();
+window.addEventListener('load',()=>document.body.classList.add('loaded'));
+renderCatalog();
+const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible')}),{threshold:.08});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeQuote();closeService()}});
+</script>
+</body>
+</html>
